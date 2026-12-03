@@ -3,6 +3,7 @@
 ### ** CHECKLIST
 - 1. Usuarios y Grupo (proyecto, /srv/proyecto).
 - 2. Sudo y permisos (chmod, chown, wheel).
+
      2.1 chmod
      Define qué se puede hacer con un archivo o carpeta (leerlo, modificarlo o ejecutarlo) y quién puede hacerlo (el dueño, su grupo o el resto de usuarios).
      <img width="959" height="539" alt="Captura de pantalla 2026-12-03 011828" src="https://github.com/user-attachments/assets/d9ad211c-7f11-4729-b828-f119900011e3" />

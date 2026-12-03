@@ -23,7 +23,7 @@
 |Numero de punto |Estado|Marcar como completado|
 |---|---|---|
 |punto 1|solo falta subir capturas de pantalla|completado al 100%|
-|punto 2|||
+|punto 2||completado al 100%|
 |punto 3|||
 |punto 4|||
 |punto 5|||

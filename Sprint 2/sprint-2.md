@@ -24,8 +24,10 @@
       Se instala el motor principal de Docker, la interfaz de línea de comandos y el entorno de ejecución containerd:
       <img width="934" height="527" alt="Captura de pantalla 2026-12-03 220737" src="https://github.com/user-attachments/assets/770492c2-d264-450c-ac65-ee9a2f4944bc" />
       se utiliza el codigo:sudo dnf install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+
       8.2 Iniciar y habilitar el servicio de Docker
      <img width="932" height="521" alt="Captura de pantalla 2026-12-03 221319" src="https://github.com/user-attachments/assets/9d23d9e4-9d64-4edd-9894-e25b624c3b84" />
+
      8.3 Configurar el grupo docker (usar Docker sin sudo)
        Crea el grupo docker
      <img width="959" height="538" alt="Captura de pantalla 2026-12-03 222441" src="https://github.com/user-attachments/assets/a07756f8-25f9-492a-bc5b-5c146fca4edd" />

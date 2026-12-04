@@ -19,7 +19,8 @@
 - 6. Script de consola (con argumentos y validaciones).
 - 7. Procesos (estados R, S, T, Z).
 - 8. Docker Engine (hello-world y grupo docker).
-     8.1 Instalar Docker Engine
+
+      8.1 Instalar Docker Engine
       Se instala el motor principal de Docker, la interfaz de línea de comandos y el entorno de ejecución containerd:
       <img width="934" height="527" alt="Captura de pantalla 2026-12-03 220737" src="https://github.com/user-attachments/assets/770492c2-d264-450c-ac65-ee9a2f4944bc" />
       se utiliza el codigo:sudo dnf install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin

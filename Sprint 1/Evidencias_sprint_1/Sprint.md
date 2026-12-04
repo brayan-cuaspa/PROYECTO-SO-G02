@@ -274,6 +274,7 @@ mint montado en virtual box :)
 
 ### **-video de 3 minutos 2 commits por integrante 
 - LINK: [https://youtu.be/95-AqUwfWZQ]
+- LINK: [https://www.youtube.com/watch?v=pCTf1GZEyng]
 
 ## **codigo archivo codigo_sprint1.txt** 
 ### Este Codigo fue enviado el dia miercoles es muy necesario para obtener la nota maxima sin el es Sprint 1 queda descalificado 

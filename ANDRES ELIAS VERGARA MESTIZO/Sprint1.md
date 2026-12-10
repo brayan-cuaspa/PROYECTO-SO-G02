@@ -1,5 +1,6 @@
                                                    Instalación y configuración de  las dos VMs
  Configuración de la Red :configuración de adaptadores de red de VirtualBox y terminales con ip a y ping -c.
+ 
  1.ip a 
  
  a) C.Grafica

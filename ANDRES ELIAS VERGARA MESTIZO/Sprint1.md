@@ -22,6 +22,7 @@ Segunda
 <img width="959" height="539" alt="721508621-034e9ef2-ec6b-4b3a-a541-92eb5670c765" src="https://github.com/user-attachments/assets/5511d98d-599f-4890-b75b-0dfd46bdca3d" />
 
 
+
 Tercera
 <img width="959" height="539" alt="721509567-9d2ed1ba-ff15-4dc0-b474-2b0ce439edec" src="https://github.com/user-attachments/assets/c3008bf8-b508-42f1-b693-003ef1b96549" />
 

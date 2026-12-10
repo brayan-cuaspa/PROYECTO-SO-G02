@@ -28,14 +28,13 @@ Tercera
 
 
 Cuarta
+
 <img width="959" height="539" alt="721510422-aab6e296-1a7f-4e91-9dd5-0a59e6f5e609" src="https://github.com/user-attachments/assets/02ee2d00-b661-4046-ada2-df6eab4baf2f" />
 
 
 Quinta
+
 <img width="959" height="539" alt="721511380-9d677901-c3b9-42d4-8335-8c45276910ce" src="https://github.com/user-attachments/assets/79627f98-b0a1-42b9-85bc-823ebe8e9edc" />
-
-
-
 
 
  Configuración de la Red :configuración de adaptadores de red de VirtualBox y terminales con ip a y ping -c 4).

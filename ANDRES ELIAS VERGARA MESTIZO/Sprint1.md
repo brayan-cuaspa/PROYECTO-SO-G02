@@ -13,6 +13,7 @@ La máquina de consola (g02-consola), con Rocky Linux 9 en modo consola sin ento
 <img width="959" height="539" alt="721474499-093eafcb-778c-46a9-b7c9-9dc9a6dcf93a" src="https://github.com/user-attachments/assets/600060db-d8df-4e0c-bc63-e0eb9d8c6635" />
 
 Luego instalamos las cinco herramientas requeridas mediante dnf: make, rsync, curl, git y wget, verificando sus versiones.
+
 Primera
 <img width="959" height="539" alt="721507288-c0f5aba9-9406-4998-81e6-b0ba39f052e9" src="https://github.com/user-attachments/assets/1572638d-7f71-415e-ab32-b88573b18f58" />
 

@@ -5,8 +5,8 @@ Creamos manualmente tres particiones: / (raíz en ext4 de 15 GB), swap de 3 GB y
 <img width="959" height="539" alt="721109335-6975a199-b708-40ba-a993-1679c373acc0" src="https://github.com/user-attachments/assets/2eb7a514-9239-499d-9a5f-7079abbe1b80" />
 Además de instalar y probar los navegadores Firefox y Chromium, junto con los editores Gedit y Nano.
 
-<img width="959" height="539" alt="721111521-81c1e191-1d23-4560-9fce-618ca081277f" src="https://github.com/user-attachments/assets/878aa94d-130e-4718-90b6-24516617a95a" />
-<img width="959" height="539" alt="721115526-64f98ff7-1de4-4384-9ecb-0fec77760ca0" src="https://github.com/user-attachments/assets/83977dc4-da7a-43e2-b5b5-a4a2b80170b4" />
+<img width="959" height="539" alt="721115526-64f98ff7-1de4-4384-9ecb-0fec77760ca0" src="https://github.com/user-attachments/assets/6f6d83c9-65ea-4444-8612-8db9400c359f" />
+<img width="959" height="539" alt="721111521-81c1e191-1d23-4560-9fce-618ca081277f" src="https://github.com/user-attachments/assets/6f0efbb4-3437-487d-87f1-faa7c1db49b6" />
 
 
 

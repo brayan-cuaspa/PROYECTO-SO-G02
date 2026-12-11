@@ -7,7 +7,7 @@
 |recurso|para que se uso|
 |---|---|
 |proyecto final sistemas operativos pdf|fue de donde se saco las tabla que sirvió para hacer una lista de lo que se requiere para alcanzar la nota máxima solo se uso esa tabla. nada mas del documento se leyo|
-|sitio de ejemplo| de ahi se copio la estructura para tener una idea mas clara porque al inicio no se sabia como escribir o hacer un codigo en github despues de haber aprendido **se crea una estructura propia sin copiar y pegar del sitio de ejemplo para asi evitar plagio**|
+|sitio de ejemplo| de ahi se inspiro la estructura para tener una idea mas clara porque al inicio no se sabia como escribir o hacer un codigo en github despues de haber aprendido **se crea una estructura propia sin copiar y pegar del sitio de ejemplo para asi evitar plagio**|
 
   
 [Proyecto Final Sistemas Operativos 2026 Sem_2_V11 (1).pdf](https://github.com/user-attachments/files/36195118/Proyecto.Final.Sistemas.Operativos.2026.Sem_2_V11.1.pdf)
@@ -42,6 +42,10 @@
 <https://drive.google.com/file/d/1YlfXrhx_P2nJJnAXmuu5EcySNWmxdKoA/view?usp=sharing>
 
 ## que hizo (brayan javier)
+
+### video explicativo
+
+<https://youtu.be/sRiB7GrDx8Q>
 
 - crea la pagina en gitHub
 

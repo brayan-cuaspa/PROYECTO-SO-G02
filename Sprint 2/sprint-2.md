@@ -171,9 +171,18 @@ lanzador en ejecucion
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/02bb8ecd-de61-46a3-a33b-fb584995b1bc" />
 
-### monitor del sistema operativo :)
+### monitor del sistema operativo operando :)
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/3858244e-5a70-4141-a772-2e71b0e6fbd4" />
+
+## haciendo uso de la herramienta git 
+- para subir desde Linux mint el Script
+### instalacion de git en g02-grafica
+ <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/54a50340-3201-4ed5-9af3-e2051c7f7496" />
+ 
+
+
+## punto 6 
 
 
 

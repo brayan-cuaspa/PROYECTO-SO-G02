@@ -188,10 +188,32 @@ lanzador en ejecucion
 ### Comprobante de que los archivos fueron creados correctamente 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/ffb7932c-30d5-4e29-a580-46279816d2a7" />
 
- 
+parte 2
 
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/8e8995b1-4c2a-42ed-a230-23fd5aae8c65" />
+
+parte 3
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/6b7fbd4c-7911-43b6-baef-b7b4018cc537" />
 
 ## punto 6 
+
+### creando el script g02-consola
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/aaa495eb-260b-4516-a0d3-63415e302361" />
+
+### creacion del respaldo
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/ef208a6e-a128-4dd6-a4a5-94c47010dd9d" />
+
+## correccion de error 
+- se fue una comilla de mas en el ""ECHO"
+
+### ERROR NO HABIA TAR 
+el hecho de que no este por eso daba error de codigo 5 y NO se podia crear el respaldo
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d44390f0-56f2-45f7-aae7-3393ef4eddb2" />
+### respaldo subido con exito 
+- tambien se demuestra el caso de error cuando hace falta la carpeta de destino
+<img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/cf98e58e-e037-4729-a032-1fca6ee2c857" />
 
 
 

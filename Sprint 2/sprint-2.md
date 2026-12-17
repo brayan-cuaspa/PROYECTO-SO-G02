@@ -1,15 +1,86 @@
 # **SPRINT 2 DESARROLLO**
 ## **Los 8 PUNTOS que aseguran la nota máxima (1.2) para sprint 2  
-### ** CHECKLIST
-- 1. Usuarios y Grupo (proyecto, /srv/proyecto).
-- 2. Sudo y permisos (chmod, chown, wheel).
-- 3. Firewall (SSH sí, resto no; puerto 8080).
-- 4. Llave SSH (entrar sin contraseña y actualizar).
-- 5. Script gráfico (con función, if, ciclo, lanzador .desktop).
-- 6. Script de consola (con argumentos y validaciones).
-- 7. Procesos (estados R, S, T, Z).
-- 8. Docker Engine (hello-world y grupo docker).
+### lista de requisitos para alcanzar la nota máxima 
+
+|Punto| En que consiste| Que se entrega|
+|---|---|---|
+|- 1.| Usuarios y Grupo (proyecto, /srv/proyecto).|Usuario por integrante: (andresmeztizo, brayan17) grupo proyecto :go2 carpeta /srv/proyecto (grupo lee/escribe, demás no entran)|
+|- 2.| Sudo y permisos (chmod, chown, wheel).|Un usuario con sudo (wheel), otro sin sudo; ejemplo de chmod y chown|
+|- 3.| Firewall (SSH sí, resto no; puerto 8080).|SSH permitido, lo demás negado; puerto 8080 cerrado (curl falla desde gráfica) y luego abierto (curl responde)|
+|- 4.| Llave SSH (entrar sin contraseña y actualizar).|Generar llave en gráfica, copiarla a consola, entrar sin contraseña; actualizar sistema|
+|- 5.| Script gráfico (con función, if, ciclo, lanzador .desktop).|Bash útil con función, if, ciclo y comentarios; lanzador .desktop con ícono|
+|- 6.| Script de consola (con argumentos y validaciones).|Con argumento, validaciones, mensajes claros y código de salida ≠ 0 si falla (ej. backup de /srv/proyecto)|
+|- 7.| Procesos (estados R, S, T, Z).|ps, top/htop, pstree, pgrep, kill, pkill, nice, renice, /proc y estados R, S, T, Z (con zombi.py)|
+|- 8.| Docker Engine (hello-world y grupo docker).|nstalación oficial, usuario en grupo docker, docker ps sin sudo, hello-world, docker info y df -h /var/lib/docker|
+## punto 1 (Usuarios y Grupo (proyecto, /srv/proyecto))
+### Crear grupo del proyecto y usuario
+|Recursos/Codigos|para que sirve|
+|---|---|
+|sudo groupadd|para crear el grupo|
+|sudo useradd|para añadir usuario| 
+|echo "usuario",sudo chpasswd|actualiza contraseñas de usuarios en Linux por lotes leyendo pares|
+
+### Creando grupo y agregando a brayan17
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/e9f63027-70c2-45ab-9e61-be792b8f377a" />
+
+creacion de usuarios grupo completa
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/4096fe98-e682-45da-90aa-4df79402efab" />
+
+brayan17 como administrador grupo 1001 (wheel/10)
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/b3b6f1d5-7357-40d1-8c0f-856da46d5190" />
+
+permiso denegado (andresmeztizog02-consola) cd srv/proyecto
+-se demuestra que los demas no entran solo el usuario administrador
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/cd8a278f-ee98-4f85-9a02-e1d70c6451dc" />
+
+
+
+
+
+
+
+
+
 ## punto 2 (Sudo y permisos (chmod, chown, wheel)
+
+# 1. Crear archivo de prueba con root
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/b2f5aeb1-2844-4bf2-b9c0-e9ccffb4d068" />
+
+date
+sudo touch /srv/proyecto/archivo_prueba.txt
+sudo chown andresmeztizo:proyecto /srv/proyecto/archivo_prueba.txt
+sudo chmod 750 /srv/proyecto/archivo_prueba.txt
+ls -l /srv/proyecto/archivo_prueba.txt
+sudo ls /root
+# 2. Ejemplo de CHOWN (cambiar dueño a andresmeztizo y grupo proyecto)
+sudo chown andresmeztizo:proyecto /srv/proyecto/archivo_prueba.txt
+
+# 3. Ejemplo de CHMOD (dueño rwx, grupo r-x, otros nada = 750)
+sudo chmod 750 /srv/proyecto/archivo_prueba.txt
+
+# 4. Mostrar resultado de chown y chmod
+ls -l /srv/proyecto/archivo_prueba.txt
+
+# 5. SUDO PERMITIDO (como brayan17)
+sudo ls /root
+
+
+su - andresmeztizo
+sudo ls /root
+
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/4971c4c0-99ca-49fc-887d-cd5357e53d91" />
+
+### "Date"
+- con el comando date evidenciamos la hora aunque se ve la hora del computador para comprobar
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/46f9c15a-ecf1-424f-b09c-d82f5e0e0128" />
+
+## Parte hecha por Andres Meztizo 
  2.1 chmod
      Define qué se puede hacer con un archivo o carpeta (leerlo, modificarlo o ejecutarlo) y quién puede hacerlo (el dueño, su grupo o el resto de usuarios).
      <img width="959" height="539" alt="Captura de pantalla 2026-12-03 011828" src="https://github.com/user-attachments/assets/d9ad211c-7f11-4729-b828-f119900011e3" />
@@ -19,6 +90,13 @@
      2.3 wheel
      A diferencia de (chmod y chown, wheel) no es un comando, sino un grupo especial de usuarios en Linux (como Rocky Linux).Su función es dar permisos de administrador           sudo a los usuarios que estén dentro de él.
      <img width="953" height="539" alt="Captura de pantalla 2026-12-03 022836" src="https://github.com/user-attachments/assets/b89d79ee-58f0-4557-95df-da8ed3da78c3" />
+
+## punto 3 FIREWALL
+
+firewall esta en running 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d1951061-da53-4498-b67e-57c9386a7a0f" />
+
 
 ## punto 8 Docker Engine (hello-world y grupo docker).
 

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Monitor del Sistema
+Exec=/home/brayan/monitor_sistema.sh
+Icon=utilities-terminal
+Terminal=true

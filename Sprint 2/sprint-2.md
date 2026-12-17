@@ -110,6 +110,79 @@ cerrando el servidor pkill
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/3d54da1e-0a79-4ce3-8565-ef957716674b" />
 
+## punto 4 llave ssh y actualización del sistema
+
+generacion y añadido de la llave
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5750c203-ddbd-41c5-86cf-85eb3242d8c6" />
+
+llave creada con exito
+- no fue necesario introducir la contraseña para acceder por ssh
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/06f6c248-cc31-4e9e-beb6-d76c9e853207" />
+
+demostrando el host y el whoami desde g02-grafica 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/957b868f-c96f-458c-aa20-b30b824ed7f1" />
+
+actualizando el sistema Rocky Linux
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/75143bdb-ee57-4b2f-ad56-3b47a813482d" />
+
+Sistema acualizado 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/123624a1-4bdc-4349-b69d-f3e4887931b6" />
+
+## punto 5 script de g02-grafica
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/bb58e220-0c8e-4027-a06f-f72717bd1e8d" />
+
+creando el lanzador del script
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/7296855e-204e-43a4-8e00-ecc6b1ec80a9" />
+
+codigo del script
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d408d76f-0706-4896-af69-21d95e8fa843" />
+parte 2 del script 
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/73188329-6376-4d11-bd5d-06f96f296bfb" />
+el lanzador del script
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/8475a85e-08a7-439c-9490-9745bac82565" />
+lanzador en ejecucion
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5140dde8-546b-4b5d-97b6-1ec82649067e" />
+
+### correccion sript awk 
+- al redactar se me olvido un & debido a eso el awk lanza un error pero se corregira para evitar una amenaza parcial hacia la nota maxima del 70%
+
+### correccion del script
+- esta vez se hiba redactando con mas detalles y comentarios para tener una estructura entendible y organizada para no estar buscando los valores especiales condicionales o bucles for, find, if, AWK
+
+ <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/36dc72e6-b5a9-43ef-9d83-a7b0b3eba120" />
+
+### ejecutando la version corregida
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/2178a71f-0b7c-4cad-b8c8-76a46f3e4b88" />
+
+### version corregida limpia
+- con esta captura se asegura que todo salio bien en el paso #5 que amenazaba con disminuir la nota maxima 70%
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/ff95bbf1-6502-46fd-b86f-66eb65c9d717" />
+
+### volviendo a ejecutar el lanzador de script (corregido)
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/02bb8ecd-de61-46a3-a33b-fb584995b1bc" />
+
+### monitor del sistema operativo :)
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/3858244e-5a70-4141-a772-2e71b0e6fbd4" />
+
+
+
+
+
+
+
+
+
 
 
 

@@ -36,14 +36,6 @@ permiso denegado (andresmeztizog02-consola) cd srv/proyecto
 -se demuestra que los demas no entran solo el usuario administrador
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/cd8a278f-ee98-4f85-9a02-e1d70c6451dc" />
 
-
-
-
-
-
-
-
-
 ## punto 2 (Sudo y permisos (chmod, chown, wheel)
 
 # 1. Crear archivo de prueba con root
@@ -97,6 +89,30 @@ firewall esta en running
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d1951061-da53-4498-b67e-57c9386a7a0f" />
 
+solo ssh permitido 
+- puerto 8080 desabilitado por el momento en el suiguiente paso se activa
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a92e471c-cb2d-42ef-af4a-7165cd3268e5" />
+
+puerto 8080 desabilitado fallo de conexion
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/40133269-7ee3-4549-84a7-51ac56171a4c" />
+
+habilitando puerto 8080
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5d0add02-e89a-4c55-99ae-80ac0aa8a3e8" />
+
+
+puerto 8080 habilitado genera HTML
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/1a774ec7-5f2e-4f68-8916-40be87b15913" />
+
+cerrando el servidor pkill
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/3d54da1e-0a79-4ce3-8565-ef957716674b" />
+
+
+
+
 
 ## punto 8 Docker Engine (hello-world y grupo docker).
 
@@ -114,6 +130,9 @@ firewall esta en running
 
 ### ANEXOS
 <img width="709" height="239" alt="image" src="https://github.com/user-attachments/assets/2fae2cb3-2dc8-4552-aabd-be40a713bc5f" />
+
+
+
 
 
 

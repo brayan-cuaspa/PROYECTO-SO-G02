@@ -215,6 +215,52 @@ el hecho de que no este por eso daba error de codigo 5 y NO se podia crear el re
 - tambien se demuestra el caso de error cuando hace falta la carpeta de destino
 <img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/cf98e58e-e037-4729-a032-1fca6ee2c857" />
 
+### archivos montados en el repositorio desde Linux mint
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/eb640b24-11d8-4fcb-b2af-bfb5246c2a19" />
+
+parte 2
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/bb5cb2e8-3685-40d3-967a-f83430436eeb" />
+
+## punto 7 
+instalando herramientas de rocky linux para evitar fallos como el anterior con el tar 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/e19fdb69-c785-4679-8dd3-0f75e9b7f89e" />
+
+crear el script zombie
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/334d6c4f-be82-4f9d-a028-43c5a7828557" />
+
+vemos los procesoS R, S, T, Z
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/40e0b66c-f00a-44e7-a32a-f5271fbb6ee2" />
+COMPORTAMIENTO DE LOS PROCESOS
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/9b61ac1f-4e33-459c-8916-c813f4524c7a" />
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/e82c0d6c-c1f4-4d8c-9cc2-2b1058c56d2d" />
+
+EJECUTANDO CODIGO DEL PDF 
+- NECESARIOS PARA ALCANZAR LA NOTA MAXIMA
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d4e72f9d-77fd-439f-9b08-07defbe6738b" />
+
+- IMAGEN MAS CLARA
+- AQUI PODEMOS APRECIAR LOS ESTADOS DE MANERA MAS CERCANA CLARO SIN DEJAR EL DATE
+<img width="959" height="311" alt="image" src="https://github.com/user-attachments/assets/269b7392-e018-4b24-ae0b-405248e89565" />
+
+NICE Y RENICE
+- es para bajar la prioridad sin sudo
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/4b1c6520-0562-433f-9c02-6e03ea33a1a3" />
+
+
+
+
+
+
+
+
+
 
 
 

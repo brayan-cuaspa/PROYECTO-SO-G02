@@ -253,6 +253,14 @@ NICE Y RENICE
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/4b1c6520-0562-433f-9c02-6e03ea33a1a3" />
 
+SCRIPT SUBIDO A GITHUB
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/110061ed-cc1a-46f4-a496-57f295d710cc" />
+DEMOSTRACION EN EL REPOSITORIO
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d99a404a-abb8-42f1-97f4-23f49944061a" />
+
+
 
 
 

@@ -179,6 +179,12 @@ lanzador en ejecucion
 - para subir desde Linux mint el Script
 ### instalacion de git en g02-grafica
  <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/54a50340-3201-4ed5-9af3-e2051c7f7496" />
+
+### archivos script y desktop subidos a GitHub 
+- desde la VM g02-grafica
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/9134be74-e4a6-4d94-b65f-d3ffa5a70fb4" />
+
  
 
 

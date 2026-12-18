@@ -355,7 +355,9 @@ Generacion y añadido de la llave
 
 ### ANEXOS
 - VIDEO MINIMO 3 MIN
-LINK: https://youtu.be/rYVukHcdaZo
+LINKS:
+BRAYAN (https://youtu.be/rYVukHcdaZo)
+ANDRES (https://youtu.be/3Hub4RtJ13E)
 
 - ANEXAMOS ESTA IMAGEN COMO DEFENSA DE QUE ES POSIBLE QUE EL DOCENTE CALIFIQUE EL SPRINT 2 AL 70% POR ENTREGA TARDIA NO HAN PASADO LOS 7 DIAS
 

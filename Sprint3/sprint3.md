@@ -367,7 +367,7 @@ Durante este Sprint se trabaja con Docker y Kubernetes para comprender el proces
 
 **Integrante 1 – [andres elias vergara mestizo]:**
 
-[Escribir una conclusión individual de 4 a 6 líneas sobre los conocimientos adquiridos y las actividades realizadas.]
+concluyo que la asignatura so me ah enseñado muchos conocimientos necesarios para el transcurso de mi carrera no solo en la identificacion de codigo atravez del cmd , si no tambien dando ah entender que es un so, eh adquirido conocimientos los cuales pueden mejorar,pero aun asi es una asignatura la cual me ah enseñado mucho de virtualizacion,docker y distintos conocimientos en especial este proyecto el cual ,nos ayuda ah aplicar todo esa teoria vista a lo largo del semestre.
 
 **Integrante 2 – [Nombre]:**
 

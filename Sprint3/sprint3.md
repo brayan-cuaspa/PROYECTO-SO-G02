@@ -608,7 +608,7 @@ CONCLUSION 2 ANDRES MEZTIZO
 - concluyo que la asignatura so me ah enseñado muchos conocimientos necesarios para el transcurso de mi carrera no solo en la identificacion de codigo atravez del cmd , si no tambien dando ah entender que es un so, eh adquirido conocimientos los cuales pueden mejorar,pero aun asi es una asignatura la cual me ah enseñado mucho de virtualizacion,docker y distintos conocimientos en especial este proyecto el cual ,nos ayuda ah aplicar todo esa teoria vista a lo largo del semestre.
 
 ### ANEXOS
-- Video de sustentación LINK:
+- Video de sustentación LINK:[https://youtu.be/S9E8DFjarv8]
 
 ### Tabla de clasificacion hizo cada mienmbro en el sprint 3
 

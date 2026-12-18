@@ -418,14 +418,13 @@ docker pull TU_USUARIO/g02-debian:1.0
 
 ### SOLUCIONANDO EL ERROR DE LA LINEA 16
 
-
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/7397d581-6842-49e0-a96f-50e631e41362" />
 
 ### Punto importante los nodos todavia no estaban en ready en la captura anterior debido a que estaba descargando las imagenes
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a4996ce6-ee3f-4a6e-9cea-1c25c8a73067" />
 
-- replicas de kubernetes en READY
+- Replicas de kubernetes en READY
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/badafdae-0a3a-4500-b15f-05c708670429" />
 
@@ -434,11 +433,11 @@ docker pull TU_USUARIO/g02-debian:1.0
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/043ba690-eb20-4d6e-b879-0659f4312510" />
 
-- version de git
+- Version de git
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/340b21bf-9b1a-42b5-9ee8-f2adf0a9a507" />
 
-- escalado de las cuatro replicas RUNNING
+- Escalado de las cuatro replicas RUNNING
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d2d8bf76-052b-4178-98d7-7f18e5c960f7" />
 
@@ -447,38 +446,15 @@ docker pull TU_USUARIO/g02-debian:1.0
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a024d56a-3363-42a6-ba08-d5dbb3524902" />
 
-### dato importante
+### Dato importante
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a03c9f13-5046-4af7-942d-6842a9fe813e" />
 
 comprobante de que los 4 pod a pesar de que ha sido eliminado uno crea otro y si pongo a dormir a todos siguen corriendo esto es porque Al borrar el pod 5l9j8 el ReplicaSet asociado al Deployment detectó que solo quedaban 3 réplicas y creó automáticamente el pod 5l55b para volver a las 4 réplicas deseadas. Kubernetes mantiene el estado declarado mediante este bucle de reconciliación ademas el miniKube corre en --driver=docker del mi usuario brayan17 sin sudo
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Instalación y configuración de Minikube
+## Esta parte la hizo ANDRES MEZTIZO
+- Comprobo e hizo el procedimiento necesario para conorar el sprint 3 finalizando el 4 punto de las replicas y ymal
+### Instalación y configuración de Minikube
 
 Se utiliza Minikube para implementar un entorno local de Kubernetes en la máquina Rocky Linux.
 
@@ -623,44 +599,17 @@ minikube kubectl -- get pods
 
 Un Deployment administra un ReplicaSet, que se encarga de mantener el número de réplicas configurado. Cuando se elimina un Pod, Kubernetes detecta que existe una réplica faltante y crea otro Pod para recuperar el estado deseado.
 
-### Evidencias
+### Conclusión del Sprint 3
 
-[Insertar captura del Deployment aplicado]
+Durante este Sprint se trabaja con Docker y Kubernetes para comprender el proceso de construcción publicación y administración de contenedores Se utiliza Debian como imagen base y se configura un usuario sin privilegios administrativos Además mediante Minikube se implementa un Deployment que permite administrar varias réplicas y comprobar la capacidad de Kubernetes para mantener el estado deseado de una aplicación.
 
-[Insertar captura de los dos Pods iniciales]
+CONCLUSION 2 ANDRES MEZTIZO 
 
-[Insertar captura de acceso al Pod y ejecución de comandos]
+- concluyo que la asignatura so me ah enseñado muchos conocimientos necesarios para el transcurso de mi carrera no solo en la identificacion de codigo atravez del cmd , si no tambien dando ah entender que es un so, eh adquirido conocimientos los cuales pueden mejorar,pero aun asi es una asignatura la cual me ah enseñado mucho de virtualizacion,docker y distintos conocimientos en especial este proyecto el cual ,nos ayuda ah aplicar todo esa teoria vista a lo largo del semestre.
 
-[Insertar captura del escalamiento a cuatro réplicas]
-
-[Insertar captura de eliminación y recreación de un Pod]
-
+### ANEXOS
+- Video de sustentación LINK: 
 
 
-
-
-## Conclusión del Sprint 3
-
-Durante este Sprint se trabaja con Docker y Kubernetes para comprender el proceso de construcción, publicación y administración de contenedores. Se utiliza Debian como imagen base y se configura un usuario sin privilegios administrativos. Además, mediante Minikube se implementa un Deployment que permite administrar varias réplicas y comprobar la capacidad de Kubernetes para mantener el estado deseado de una aplicación.
-
-##  Conclusiones individuales
-
-**Integrante  – [andres elias vergara mestizo]:**
-
-concluyo que la asignatura so me ah enseñado muchos conocimientos necesarios para el transcurso de mi carrera no solo en la identificacion de codigo atravez del cmd , si no tambien dando ah entender que es un so, eh adquirido conocimientos los cuales pueden mejorar,pero aun asi es una asignatura la cual me ah enseñado mucho de virtualizacion,docker y distintos conocimientos en especial este proyecto el cual ,nos ayuda ah aplicar todo esa teoria vista a lo largo del semestre.
-
-**Integrante  – [Nombre]:**
-
-[Escribir una conclusión individual de 4 a 6 líneas sobre los conocimientos adquiridos y las actividades realizadas.]
-
-
-
-
-## Enlaces del proyecto
-
-- **Video de sustentación:** [ENLACE DEL VIDEO]
-
-tmux new -s espejo
-tmux attach -t espejo
 
 

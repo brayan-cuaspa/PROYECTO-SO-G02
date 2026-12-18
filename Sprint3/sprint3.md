@@ -363,13 +363,13 @@ Un Deployment administra un ReplicaSet, que se encarga de mantener el número de
 
 Durante este Sprint se trabaja con Docker y Kubernetes para comprender el proceso de construcción, publicación y administración de contenedores. Se utiliza Debian como imagen base y se configura un usuario sin privilegios administrativos. Además, mediante Minikube se implementa un Deployment que permite administrar varias réplicas y comprobar la capacidad de Kubernetes para mantener el estado deseado de una aplicación.
 
-## 11. Conclusiones individuales
+##  Conclusiones individuales
 
-**Integrante 1 – [andres elias vergara mestizo]:**
+**Integrante  – [andres elias vergara mestizo]:**
 
 concluyo que la asignatura so me ah enseñado muchos conocimientos necesarios para el transcurso de mi carrera no solo en la identificacion de codigo atravez del cmd , si no tambien dando ah entender que es un so, eh adquirido conocimientos los cuales pueden mejorar,pero aun asi es una asignatura la cual me ah enseñado mucho de virtualizacion,docker y distintos conocimientos en especial este proyecto el cual ,nos ayuda ah aplicar todo esa teoria vista a lo largo del semestre.
 
-**Integrante 2 – [Nombre]:**
+**Integrante  – [Nombre]:**
 
 [Escribir una conclusión individual de 4 a 6 líneas sobre los conocimientos adquiridos y las actividades realizadas.]
 

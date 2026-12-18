@@ -1,6 +1,8 @@
-**Sprint 3 · Cierre**
+#**Sprint 3 · Cierre**#
 
 **1. Creación del Dockerfile**
+
+
 **imagen base: Debian**
 
 <img width="956" height="536" alt="crear docker y cargar debian" src="https://github.com/user-attachments/assets/fbd68098-436c-4675-bbbd-b172da83aefa" />

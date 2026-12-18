@@ -82,15 +82,8 @@
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/e9a21ff5-c39f-43b6-8aa5-1084a5b6d89e" />
 
-
-
-
-
-
-
-
-
-
+## PARTE HECHA POR ANDRES MEZTIZO
+- esta seccion andres hizo el procedimiento necesario para completar el punto 1 
 
 ##  Construcción de la imagen Docker
 
@@ -162,7 +155,69 @@ docker run --rm g02-debian:1.0 whoami
 
 <img width="950" height="535" alt="docker run whoami" src="https://github.com/user-attachments/assets/4e255d83-42de-41a8-8510-9ece7bbd147f" />
 
+### Punto 2: Contenedor 
+- Ítems necesarios para completar el punto 2
+(run, ps, exec, logs, stop, rm, inspect)
+- un contenedor interactivo
+- todos los comando utilizados seran anexados a la parte final de este recorrido para llevar un mejor orden esto es necesario y lo exige las instrucciones dadas en el campus Codigo-sprint 3
 
+### Arrancar el contenedor en segundo plano
+- Esto es posible por que usa la imagen propia arranca interactivo deja un mensaje en los logs para que docker logs tenga salida visible
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/fcc528d7-7deb-489c-92a1-25ec5a0808c8" />
+
+### Docker ps 
+- para ver si el contenedor esta corriendo
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5bfe61a2-fbfd-4a00-81be-53430290b3a2" />
+
+### Parte 2.1 Usuarios sin privilegios 
+- podemos ver que esta brayan
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/8d1c776d-7555-46ea-aba9-63ad5cf4d953" />
+
+### Herramientas y su respectiva version
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/955a0767-ba46-45dc-8a4a-d1fa0ab7b3ea" />
+
+### Ver log
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/00744acd-e62f-46e2-802b-ff905ff161f9" />
+
+### Inspeccion del contenedor 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a11b6448-0de1-4b87-b26e-0da4f7c0fb69" />
+
+### Detener el contenedor y ver contenedores
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a54f8d90-382d-4b35-af7f-5cf4a186d501" />
+
+### Eliminar g02-contenedor con docker rmi
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/bcf2b929-c4e9-42eb-9901-21ed70ef6241" />
+
+### Menos un contenedor
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/268a1add-722a-4e72-8b1d-bb7df95a31da" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Parte hecha por Andres meztizo
 ## Creación y administración de contenedores
 
 Se creó un contenedor a partir de la imagen `g02-debian:1.0`.

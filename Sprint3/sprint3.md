@@ -141,13 +141,16 @@ docker rm g02-contenedor
 
 ### Evidencias
 
-[Insertar captura de creación del contenedor]
+<img width="950" height="533" alt="final1" src="https://github.com/user-attachments/assets/679d20e5-ddd8-4d57-8046-a1df0217a061" />
 
-[Insertar captura de docker ps]
 
-[Insertar captura de ingreso al contenedor]
 
-[Insertar captura de los registros y administración]
+<img width="959" height="538" alt="cog1" src="https://github.com/user-attachments/assets/c34647e4-dfe7-4ea7-befc-892f024a0920" />
+
+
+<img width="956" height="535" alt="kill" src="https://github.com/user-attachments/assets/0e0dae54-af26-4d2d-8826-fac42dbbd566" />
+
+
 
 ## 6. Publicación de la imagen en Docker Hub
 

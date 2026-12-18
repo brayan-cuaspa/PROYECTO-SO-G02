@@ -1,6 +1,6 @@
 # Sprint 3 – Implementación de Docker y Kubernetes
 
-## 1. Información general
+##  Información general
 
 **Proyecto:** Proyecto Final – Sistemas Operativos  
 **Grupo:** 02  
@@ -10,11 +10,11 @@
 **Imagen base de Docker:** Debian  
 **Periodo académico:** Segundo semestre de 2026.
 
-## 2. Objetivo del Sprint 3
+## Objetivo del Sprint 3
 
 Implementar y documentar el uso de tecnologías de virtualización y contenedores mediante Docker y Kubernetes, utilizando Debian como imagen base. Además, configurar un entorno Minikube para desplegar aplicaciones, administrar Pods y comprobar el funcionamiento de los servicios.
 
-## 3. Tecnologías utilizadas
+## Tecnologías utilizadas
 
 | Tecnología | Función |
 |---|---|
@@ -25,9 +25,8 @@ Implementar y documentar el uso de tecnologías de virtualización y contenedore
 | Docker Hub | Plataforma para publicar y descargar imágenes Docker. |
 | Kubernetes | Sistema para administrar aplicaciones en contenedores. |
 | Minikube | Herramienta para ejecutar Kubernetes localmente. |
-| Git y GitHub | Herramientas para controlar versiones y documentar el proyecto. |
 
-## 4. Construcción de la imagen Docker
+##  Construcción de la imagen Docker
 
 Para desarrollar esta actividad se creó un archivo llamado `Dockerfile`, utilizando Debian como imagen base.
 
@@ -98,7 +97,7 @@ docker run --rm g02-debian:1.0 whoami
 <img width="950" height="535" alt="docker run whoami" src="https://github.com/user-attachments/assets/4e255d83-42de-41a8-8510-9ece7bbd147f" />
 
 
-## 5. Creación y administración de contenedores
+## Creación y administración de contenedores
 
 Se creó un contenedor a partir de la imagen `g02-debian:1.0`.
 
@@ -152,7 +151,7 @@ docker rm g02-contenedor
 
 
 
-## 6. Publicación de la imagen en Docker Hub
+## Publicación de la imagen en Docker Hub
 
 La imagen construida se publica en Docker Hub para permitir su descarga y utilización desde otros entornos.
 
@@ -199,7 +198,7 @@ docker pull TU_USUARIO/g02-debian:1.0
 
 
 
-## 7. Instalación y configuración de Minikube
+## Instalación y configuración de Minikube
 
 Se utiliza Minikube para implementar un entorno local de Kubernetes en la máquina Rocky Linux.
 
@@ -243,7 +242,7 @@ minikube kubectl -- get nodes
 
 [Insertar captura de los nodos de Kubernetes]
 
-## 8. Creación del Deployment de Kubernetes
+## Creación del Deployment de Kubernetes
 
 Se crea un archivo llamado `deployment.yaml` para desplegar la imagen publicada en Docker Hub.
 
@@ -291,7 +290,7 @@ Se consulta el Deployment:
 minikube kubectl -- get deployments
 ```
 
-### 8.1. Acceso a un Pod
+###  Acceso a un Pod
 
 Se ingresa a uno de los Pods creados:
 
@@ -312,7 +311,7 @@ Después se sale con:
 exit
 ```
 
-### 8.2. Escalamiento del Deployment
+### Escalamiento del Deployment
 
 Se aumenta el número de réplicas de dos a cuatro:
 
@@ -326,7 +325,7 @@ Se verifica el resultado:
 minikube kubectl -- get pods
 ```
 
-### 8.3. Eliminación de un Pod
+### Eliminación de un Pod
 
 Se elimina uno de los Pods:
 
@@ -340,7 +339,7 @@ Se vuelven a consultar los Pods:
 minikube kubectl -- get pods
 ```
 
-### 8.4. Explicación del funcionamiento
+### Explicación del funcionamiento
 
 Un Deployment administra un ReplicaSet, que se encarga de mantener el número de réplicas configurado. Cuando se elimina un Pod, Kubernetes detecta que existe una réplica faltante y crea otro Pod para recuperar el estado deseado.
 
@@ -366,7 +365,7 @@ Durante este Sprint se trabaja con Docker y Kubernetes para comprender el proces
 
 ## 11. Conclusiones individuales
 
-**Integrante 1 – [Nombre]:**
+**Integrante 1 – [andres elias vergara mestizo]:**
 
 [Escribir una conclusión individual de 4 a 6 líneas sobre los conocimientos adquiridos y las actividades realizadas.]
 

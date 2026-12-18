@@ -34,7 +34,7 @@
 | Kubernetes | Sistema para administrar aplicaciones en contenedores|
 | Minikube | Herramienta para ejecutar Kubernetes localmente|
 
-### Paso previo al Punto 1 ajustar parámetros para g02-consola
+### Paso previo al Punto 4 ajustar parámetros para g02-consola
 - es muy necesario para poder correr el minikube (instruccion dada en el pdf 'proyecto final SO')
 
 ### parametros iniciales de maquina virtual c0nsola g02-consola
@@ -200,25 +200,10 @@ docker run --rm g02-debian:1.0 whoami
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/268a1add-722a-4e72-8b1d-bb7df95a31da" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Parte hecha por Andres meztizo
-## Creación y administración de contenedores
+- En esta seccion Andres Meztizo demuestra el procedimiento para realizar el punto 2 contenedores 
+
+### Creación y administración de contenedores
 
 Se creó un contenedor a partir de la imagen `g02-debian:1.0`.
 
@@ -270,7 +255,58 @@ docker rm g02-contenedor
 
 <img width="956" height="535" alt="kill" src="https://github.com/user-attachments/assets/0e0dae54-af26-4d2d-8826-fac42dbbd566" />
 
+### punto 3 Docker HUB
+**Puntos necesarios para concluir con exito el punto 3**
+- Etiquetar la imagen como usuario/nombre:versión y publicarla con docker push.
+- Borrar la imagen local y bajarla con docker pull.
+- Escribir el README de la imagen con: nombre del grupo la distribución base las herramientas y el comando 
+docker run
+- Usuario (brayandockerg2)
 
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/9c774c30-96bc-4906-9fa9-dd1d0164c1ef" />
+
+**comprobacion de imagenes existentes y aplicar docker push**
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/c8f0292a-7ea4-43ab-9669-dca8bccc65d4" />
+
+### shad256
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d453922e-121c-41fe-a170-8bdcad6c80d5" />
+
+### brayandockerg2 etiquetado
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/8c1e796f-7bd1-4b04-8773-0478d8135a5e" />
+
+### Descripcion del repositorio
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/87535c69-06fb-4ab9-9a49-408dd7e2862a" />
+
+### README 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5743a7bd-7341-45df-94ba-ddcefcebdcf7" />
+
+### Eliminar imagen local y bajarla con pull
+- imagen eliminada
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/88b2e34a-9fc8-4dbc-b72c-56771efc4912" />
+
+- Comprobante de que solo hay una imagen
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/6980f94d-5c9b-47aa-b826-d7cc419dbb33" />
+
+- Bajando la imagen del repositorio con docker pull
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/6ebf6fa3-d44f-4509-a116-67abe301113d" />
+
+- Imagen descargada
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5517d907-7567-4c6d-8a72-a57e6d13ada9" />
+
+- Comprobante de que hay dos images una hello wold y la segunda es la descargada desde el repositorio con docker pull
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d9efe58c-d330-4787-92f9-4917dd873b57" />
+
+## Parte hecha por Andres Meztizo en esta seccion andres pone a prueba los puntos necesarios para culminar el punto 3 de docker hub
 
 ## Publicación de la imagen en Docker Hub
 
@@ -314,6 +350,21 @@ docker pull TU_USUARIO/g02-debian:1.0
 
 
 <img width="955" height="533" alt="final2 1" src="https://github.com/user-attachments/assets/73b6645b-48bb-46f5-9dba-f7b7203b59a7" />
+
+### Punto 4 Kubernetes y el Minikube
+- preparando los requisitos necesarios para instalar el minikube instruccion dada en el PDF proyecto final s02
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5536585a-b587-4f5f-8eb5-8cdee3e49ac6" />
+
+### Instalacion del MiniKube
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/292ff186-55c3-4a11-8d13-600fd8eb8447" />
+
+### Arrancando el minikube
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/bbe7e9b5-5d30-4e97-ad28-0376972a67df" />
+
+
 
 
 

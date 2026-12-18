@@ -1,4 +1,4 @@
-#**Sprint 3 · Cierre**#
+**Sprint 3 · Cierre**
 
 **1. Creación del Dockerfile**
 

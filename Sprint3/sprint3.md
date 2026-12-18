@@ -1,1 +1,1 @@
-****Sprint 3 · Cierre**
+**Sprint 3 · Cierre**

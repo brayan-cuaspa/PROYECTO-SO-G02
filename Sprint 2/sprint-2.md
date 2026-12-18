@@ -364,6 +364,7 @@ LINK:
 ## TABLA DE CODIGOS UTILIZADOS 
 - en el PDF exige que los codigos usados para el sprint 2 deben ser documentados
 - la extracción de la mayoría de ellos son de PDF (proyecto final SO) y la guía de Docker PowerShell y el video de docker 26 min
+
 | Comando | Descripción |
 |---|---|
 |sudo groupadd -f proyecto | Crea el grupo proyecto|

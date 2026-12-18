@@ -608,7 +608,135 @@ CONCLUSION 2 ANDRES MEZTIZO
 - concluyo que la asignatura so me ah enseñado muchos conocimientos necesarios para el transcurso de mi carrera no solo en la identificacion de codigo atravez del cmd , si no tambien dando ah entender que es un so, eh adquirido conocimientos los cuales pueden mejorar,pero aun asi es una asignatura la cual me ah enseñado mucho de virtualizacion,docker y distintos conocimientos en especial este proyecto el cual ,nos ayuda ah aplicar todo esa teoria vista a lo largo del semestre.
 
 ### ANEXOS
-- Video de sustentación LINK: 
+- Video de sustentación LINK:
+
+### Tabla de clasificacion hizo cada mienmbro en el sprint 3
+
+|Punto|Tema|Objetivo|Sistema|Colaborador|
+|---|---|---|---|---|
+|1|Dockerfile|Construir una imagen propia a partir de Debian con git, curl, nano y gcc, usando un usuario sin privilegios|Rocky Linux (Docker)|BRAYAN-ANDRES|
+|2|Contenedor|Ejecutar y gestionar un contenedor interactivo con run, ps, exec, logs, stop, rm e inspect|Rocky Linux|BRAYAN-ANDRES|
+|3|Docker Hub|Etiquetar y publicar la imagen con push, documentar el README, borrar la local y recuperarla con pull|Rocky Linux / Docker Hub|BRAYAN-ANDRES|
+|4|Kubernetes|Desplegar en Minikube con 2 réplicas, ejecutar comandos dentro del pod, escalar a 4 y verificar la recreación automática|Rocky Linux (Minikube)|BRAYAN-ANDRES|
+
+### TABLA DE CODIGOS SPRINT 3
+- son necesarios para culminar el sprint 3 con exito
+
+### Punto 1 Docker File
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 1.1 | `mkdir -p ~/sprint3 && cd ~/sprint3` | Crea la carpeta del Sprint 3 y accede a ella. |
+| 1.2 | `cat << 'EOF' > Dockerfile ... EOF` | Crea el archivo Dockerfile desde la terminal mediante un heredoc. Sustituye los puntos suspensivos por el contenido completo del Dockerfile. |
+| 1.3 | `grep RUN ~/sprint3/Dockerfile` | Muestra las instrucciones RUN del Dockerfile para comprobar que estén completas. |
+| 1.4 | `docker build -t brayandockerg2/g02-imagen:1.0 .` | Construye la imagen Docker con el nombre del repositorio y la etiqueta 1.0. |
+| 1.5 | `docker images` | Lista las imágenes locales y permite comprobar que se creó `brayandockerg2/g02-imagen:1.0`. |
+
+### Explicación de las instrucciones del Dockerfile
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 1.6 | `FROM debian:latest` | Establece Debian como imagen base. |
+| 1.7 | `RUN apt-get update ...` | Actualiza los repositorios e instala las herramientas necesarias mediante apt. También limpia la caché para reducir el tamaño de la imagen. |
+| 1.8 | `RUN useradd ...` | Crea el usuario `brayan` sin privilegios administrativos. |
+| 1.9 | `USER brayan` | Establece a `brayan` como usuario de ejecución, en lugar de root. |
+| 1.10 | `WORKDIR` | Define el directorio de trabajo dentro de la imagen o del contenedor. |
+| 1.11 | `CMD ["bash"]` | Establece Bash como comando predeterminado al iniciar el contenedor. |
+
+## Punto 2. Creación y administración del contenedor
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 2.1 | `docker run -dit --name g02-contenedor brayandockerg2/g02-imagen:1.0 bash -c "echo 'Contenedor g02 iniciado'; sleep infinity"` | Crea e inicia el contenedor en segundo plano, con modo interactivo y terminal virtual. Muestra un mensaje inicial y mantiene el contenedor activo. |
+| 2.2 | `docker ps` | Muestra los contenedores que se encuentran en ejecución. |
+| 2.3 | `docker exec -it g02-contenedor whoami` | Ejecuta whoami dentro del contenedor y comprueba que el usuario sea `brayan`. |
+| 2.4 | `docker exec -it g02-contenedor git --version` | Verifica que Git esté instalado. |
+| 2.5 | `docker exec -it g02-contenedor bash -c "nano --version | head -n 1; gcc --version | head -n 1; curl --version | head -n 1"` | Comprueba las versiones de Nano, GCC y cURL instaladas. |
+| 2.6 | `docker logs g02-contenedor` | Muestra los registros del contenedor, incluido el mensaje inicial. |
+| 2.7 | `docker inspect g02-contenedor | head -n 35` | Muestra parte de la información detallada del contenedor: estado, imagen, redes y configuración. |
+| 2.8 | `docker stop g02-contenedor` | Detiene el contenedor de manera ordenada. |
+| 2.9 | `docker ps -a` | Lista todos los contenedores, incluidos los detenidos. |
+| 2.10 | `docker rm g02-contenedor` | Elimina el contenedor detenido. |
+
+## Punto 3. Publicación de la imagen en Docker Hub
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 3.1 | `docker login -u brayandockerg2` | Inicia sesión en Docker Hub con el usuario indicado. |
+| 3.2 | `docker push brayandockerg2/g02-imagen:1.0` | Publica la imagen con la etiqueta 1.0 en Docker Hub. |
+| 3.3 | `https://hub.docker.com/r/brayandockerg2/g02-imagen` | Dirección pública del repositorio de la imagen en Docker Hub. |
+| 3.4 | `docker rmi brayandockerg2/g02-imagen:1.0` | Elimina la imagen del almacenamiento local. |
+| 3.5 | `docker images` | Permite comprobar que la imagen ya no aparece entre las imágenes locales. |
+| 3.6 | `docker pull brayandockerg2/g02-imagen:1.0` | Descarga nuevamente la imagen desde Docker Hub. |
+| 3.7 | `docker images` | Comprueba que la imagen volvió a estar disponible localmente. |
+
+### Información del repositorio Docker Hub
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 3.8 | `brayandockerg2/g02-imagen:1.0` | Identifica la imagen publicada: usuario, repositorio y etiqueta. |
+| 3.9 | `sha256:d139874326640a33c2cbfa178e1214ab6c6e11b981f433aab3ffe54052545a4c` | Digest que identifica el contenido publicado de la imagen. |
+| 3.10 | `docker run -it brayandockerg2/g02-imagen:1.0` | Comando documentado en el README de Docker Hub para iniciar un contenedor interactivo con la imagen. |
+
+## Punto 4. Kubernetes el Minikube
+
+### 4.1. Adaptaciones previas de la máquina virtual
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 4.1.1 | Configurar 4 GB de RAM y 2 CPU para `g02-consola` | Asigna recursos a la máquina virtual. La modificación de RAM se realiza con la máquina virtual apagada. |
+| 4.1.2 | Agregar un disco virtual de 40 GB | Amplía el almacenamiento disponible para Docker, Containerd y Minikube. |
+| 4.1.3 | `/dev/sdb` | Identifica el nuevo disco agregado a la máquina virtual. |
+| 4.1.4 | `/dev/sdb1` | Identifica la partición creada en el nuevo disco. |
+| 4.1.5 | `XFS` | Sistema de archivos utilizado para formatear la partición. |
+| 4.1.6 | `/mnt/dockerstorage` | Punto de montaje utilizado para el almacenamiento adicional. |
+| 4.1.7 | `GUEST_PROVISION_NOSPACE: no space left on device` | Error de falta de espacio que se presentó durante la preparación de Minikube. |
+
+### 4.2. Comandos de ampliación y configuración del disco
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 4.2.1 | `lsblk` | Muestra los discos y dispositivos de almacenamiento disponibles. |
+| 4.2.2 | `echo -e "n\np\n1\n\n\nw" | sudo fdisk /dev/sdb` | Crea una partición primaria en el disco `/dev/sdb`. |
+| 4.2.3 | `sudo partprobe /dev/sdb` | Solicita al sistema que vuelva a leer la tabla de particiones del disco. |
+| 4.2.4 | `sudo mkfs.xfs /dev/sdb1` | Formatea la partición `/dev/sdb1` con el sistema de archivos XFS. |
+| 4.2.5 | `sudo mkdir -p /mnt/dockerstorage && sudo mount /dev/sdb1 /mnt/dockerstorage` | Crea el punto de montaje y monta la nueva partición. |
+| 4.2.6 | `sudo systemctl stop docker containerd docker.socket` | Detiene Docker, Containerd y el socket de Docker antes de migrar los datos. |
+| 4.2.7 | `sudo cp -a /var/lib/docker/. /mnt/dockerstorage/docker/` | Copia los datos existentes de Docker al nuevo disco, conservando atributos. |
+| 4.2.8 | `sudo cp -a /var/lib/containerd/. /mnt/dockerstorage/containerd/` | Copia los datos existentes de Containerd al nuevo disco. |
+| 4.2.9 | `sudo mount --bind /mnt/dockerstorage/docker /var/lib/docker` | Monta el directorio nuevo de Docker sobre su ubicación original. |
+| 4.2.10 | `sudo mount --bind /mnt/dockerstorage/containerd /var/lib/containerd` | Monta el directorio nuevo de Containerd sobre su ubicación original. |
+| 4.2.11 | `/etc/fstab` con UUID | Configura los montajes para que puedan restablecerse automáticamente al iniciar el sistema. |
+| 4.2.12 | `sudo systemctl daemon-reload` | Recarga la configuración de los servicios de systemd. |
+| 4.2.13 | `ln -s /mnt/dockerstorage/minikube ~/.minikube` | Crea un enlace simbólico para ubicar el directorio de Minikube en el almacenamiento adicional. |
+| 4.2.14 | `sudo systemctl start docker` | Inicia nuevamente el servicio Docker. |
+| 4.2.15 | `df -h /var/lib/docker /var/lib/containerd` | Comprueba el espacio y los sistemas de archivos asociados a los directorios de Docker y Containerd. |
+
+### 4.3. Instalación y configuración de Minikube
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 4.3.1 | `sudo dnf install -y conntrack-tools` | Instala las herramientas conntrack necesarias para funciones de red de Minikube. |
+| 4.3.2 | `curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64` | Descarga el binario de Minikube para Linux AMD64. |
+| 4.3.3 | `sudo install minikube-linux-amd64 /usr/local/bin/minikube` | Instala el ejecutable de Minikube en una ruta disponible para el sistema. |
+| 4.3.4 | `rm minikube-linux-amd64 && minikube version` | Elimina el archivo descargado y muestra la versión instalada de Minikube. |
+| 4.3.5 | `minikube delete --all` | Elimina todos los perfiles y clústeres anteriores de Minikube. |
+| 4.3.6 | `minikube start --driver=docker` | Inicia el clúster local utilizando Docker como controlador. Se ejecuta con el usuario normal, sin sudo. |
+| 4.3.7 | `minikube kubectl -- get nodes` | Consulta los nodos del clúster y permite verificar que el nodo `minikube` esté en estado `Ready`. |
+
+### 4.4. Despliegue y administración de réplicas en Kubernetes
+
+| Punto | Código | ¿Para qué sirve? |
+|:---:|---|---|
+| 4.4.1 | `minikube kubectl -- apply -f ~/sprint3/deployment-g02.yaml` | Aplica el archivo YAML y crea el Deployment con 2 réplicas. |
+| 4.4.2 | `minikube kubectl -- get pods -o wide` | Muestra los Pods, sus direcciones IP y su estado. Se comprueba que las dos réplicas alcancen `1/1 Running`. |
+| 4.4.3 | `minikube kubectl -- exec -it <POD> -- whoami` | Ejecuta whoami dentro de un Pod y comprueba que el usuario sea `brayan`. Reemplaza `<POD>` por el nombre real del Pod, sin escribir los signos `< >`. |
+| 4.4.4 | `minikube kubectl -- exec -it <POD> -- git --version` | Verifica la versión de Git instalada dentro del Pod. Resultado observado: `git version 2.47.3`. |
+| 4.4.5 | `minikube kubectl -- scale deployment g02-deployment --replicas=4` | Escala el Deployment de 2 a 4 réplicas. |
+| 4.4.6 | `minikube kubectl -- get pods -o wide` | Comprueba que existan 4 Pods en estado `Running` y muestra sus direcciones IP. |
+| 4.4.7 | `minikube kubectl -- delete pod <POD>` | Elimina un Pod específico. Reemplaza `<POD>` por su nombre real, sin escribir los signos `< >`. |
+| 4.4.8 | `minikube kubectl -- get pods -o wide` | Comprueba que el ReplicaSet cree un Pod de reemplazo para mantener las 4 réplicas deseadas |
+
 
 
 

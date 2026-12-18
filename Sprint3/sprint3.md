@@ -364,6 +364,57 @@ docker pull TU_USUARIO/g02-debian:1.0
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/bbe7e9b5-5d30-4e97-ad28-0376972a67df" />
 
+### Problema 1 sin espacio
+
+- GUEST_PROVISION_NOSPACE: no space left on device
+- mientras el minikube trataba de extraer la imagen base /var es de solo 3GB la imagen necesita 20 GB
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a3fe8dd6-fa86-4c28-8231-d1d0ed38a2fd" />
+
+### Solucion
+- se agrega otro disco virtual de 40 GB y se hace la partición /var/lib/docker para evitar borrar lo hecho en el sprint 1 y 2
+- particion del segundo disco
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/00b85f89-069c-4f0d-a048-b472e8dbd3b2" />
+
+- Migrando los datos de docker al segundo disco 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/ba54bc69-b3d1-441b-8444-43b1fb20fbbe" />
+
+- Datos contenereados en el directorio
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/1312b0ab-51e3-46ae-a6b9-9c364f83f5e9" />
+
+- hacer permanentes los montajes permanentes y migrar los datos de la cache del minicube y se pasan al disco gigante
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/beeb4288-f56e-4577-b760-57c7e5cb1842" />
+
+- comprobamos que ahora /var tiene el espacio necesario para albergar el miniKube y vemos la imagen intacta
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/c8eb7cb4-484c-4ab0-a35b-19b59de8c108" />
+
+- error /var todavia sigue en 3GB por que el parametro se no lo rescribio
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/87cb59cb-f2c3-412b-b0da-4e4262a3c63e" />
+
+- nueva distribucion con var/lib en 39 GB siginifica que tiene espacio de sobra para soportar al miniKube
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/0d818bf8-140f-4ab5-9525-c6922d6ed3c0" />
+
+### volviendo arrancar el miniKube
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/cec85765-dace-4062-94ad-e5a3ad0c1676" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 

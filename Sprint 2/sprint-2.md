@@ -283,6 +283,54 @@ DEMOSTRACION EN EL REPOSITORIO
 
 ## punto 8 Docker Engine (hello-world y grupo docker).
 
+instalacion de docker
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/8bf60fb2-a7c2-4090-8f8a-1388902ac899" />
+
+habilitando el servicio 
+
+- aqui se evidencia que el ssh esta en sesion cerrada el pdf lo exige
+
+<img width="959" height="495" alt="image" src="https://github.com/user-attachments/assets/29480e58-2ffc-44e3-a24d-462a3b46a681" />
+
+docker sin sudo
+
+<img width="959" height="483" alt="image" src="https://github.com/user-attachments/assets/e9882f6a-148b-4030-9bb1-9507f2fe4d99" />
+
+<img width="959" height="509" alt="image" src="https://github.com/user-attachments/assets/23bcb3b7-b3bf-4b4f-adb0-9796bf7930d3" />
+
+servidor de docker engine 
+
+<img width="959" height="511" alt="image" src="https://github.com/user-attachments/assets/1f354b97-f071-4b43-ab13-686d8afaa71c" />
+
+sistema de docker activo
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a66a4c3a-d2be-495c-b62b-52628c300ab2" />
+
+hanilitando docker
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/29d04407-f199-48d1-b529-5827d32749d8" />
+
+punto completado al 100%
+<img width="959" height="508" alt="image" src="https://github.com/user-attachments/assets/9813f552-dd21-42f3-b215-828130e664af" />
+
+codigo en rocky linux
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/4ae26c73-ce9a-4642-bcfd-eded7167e160" />
+
+codigo en linux mint
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/b18bb8fd-5aac-4e84-ab2d-5bae9299b68e" />
+
+
+
+
+
+
+
+
+
+
+esta parte la hizo andres
+
 8.1 Instalar Docker Engine
       Se instala el motor principal de Docker, la interfaz de línea de comandos y el entorno de ejecución containerd:
       <img width="934" height="527" alt="Captura de pantalla 2026-12-03 220737" src="https://github.com/user-attachments/assets/770492c2-d264-450c-ac65-ee9a2f4944bc" />

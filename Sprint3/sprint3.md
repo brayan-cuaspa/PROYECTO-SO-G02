@@ -176,7 +176,7 @@ docker push TU_USUARIO/g02-debian:1.0
 
 Para comprobar la publicación se consulta el repositorio:
 
-**Enlace de Docker Hub:** [PEGAR AQUÍ EL ENLACE PÚBLICO]
+**Enlace de Docker Hub:** [docker push andreseliasvergara2565191/g02-debian:tagname]
 
 Posteriormente, se comprueba la descarga:
 
@@ -186,11 +186,18 @@ docker pull TU_USUARIO/g02-debian:1.0
 
 ### Evidencias
 
-[Insertar captura del repositorio público de Docker Hub]
+<img width="958" height="527" alt="repositorio" src="https://github.com/user-attachments/assets/e9307cad-de2d-44d8-8f12-79a47895b495" />
 
-[Insertar captura de la publicación de la imagen]
 
-[Insertar captura de la descarga de la imagen]
+<img width="959" height="529" alt="final2" src="https://github.com/user-attachments/assets/063e1adc-ed42-40b7-ad00-b5b3498519ed" />
+
+
+
+<img width="955" height="533" alt="final2 1" src="https://github.com/user-attachments/assets/73b6645b-48bb-46f5-9dba-f7b7203b59a7" />
+
+
+
+
 
 ## 7. Instalación y configuración de Minikube
 

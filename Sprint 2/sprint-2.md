@@ -359,6 +359,7 @@ LINKS:
 BRAYAN (https://youtu.be/rYVukHcdaZo)
 ANDRES (https://youtu.be/3Hub4RtJ13E)
 
+
 - ANEXAMOS ESTA IMAGEN COMO DEFENSA DE QUE ES POSIBLE QUE EL DOCENTE CALIFIQUE EL SPRINT 2 AL 70% POR ENTREGA TARDIA NO HAN PASADO LOS 7 DIAS
 
 <img width="709" height="239" alt="image" src="https://github.com/user-attachments/assets/2fae2cb3-2dc8-4552-aabd-be40a713bc5f" />

@@ -356,15 +356,11 @@ Un Deployment administra un ReplicaSet, que se encarga de mantener el número de
 
 [Insertar captura de eliminación y recreación de un Pod]
 
-## 9. Documentación y control de versiones
 
-El desarrollo del proyecto se documenta en GitHub, donde se almacenan los archivos de configuración, Dockerfile, manifiestos de Kubernetes, evidencias y documentación de cada Sprint.
 
-**Repositorio del grupo:** [PEGAR AQUÍ EL ENLACE DE GITHUB]
 
-Se registran los cambios mediante commits individuales que reflejan las actividades realizadas por cada integrante.
 
-## 10. Conclusión del Sprint 3
+## Conclusión del Sprint 3
 
 Durante este Sprint se trabaja con Docker y Kubernetes para comprender el proceso de construcción, publicación y administración de contenedores. Se utiliza Debian como imagen base y se configura un usuario sin privilegios administrativos. Además, mediante Minikube se implementa un Deployment que permite administrar varias réplicas y comprobar la capacidad de Kubernetes para mantener el estado deseado de una aplicación.
 
@@ -378,19 +374,10 @@ Durante este Sprint se trabaja con Docker y Kubernetes para comprender el proces
 
 [Escribir una conclusión individual de 4 a 6 líneas sobre los conocimientos adquiridos y las actividades realizadas.]
 
-**Integrante 3 – [Nombre]:**
 
-[Escribir una conclusión individual de 4 a 6 líneas sobre los conocimientos adquiridos y las actividades realizadas.]
 
-## 12. Uso de herramientas de inteligencia artificial
 
-Durante el desarrollo del proyecto se utilizaron herramientas de inteligencia artificial como apoyo para comprender comandos, resolver dudas técnicas, revisar configuraciones y organizar la documentación.
+## Enlaces del proyecto
 
-Los integrantes verificaron los procedimientos y realizaron las actividades prácticas correspondientes.
-
-## 13. Enlaces del proyecto
-
-- **Repositorio GitHub:** [ENLACE DEL REPOSITORIO]
-- **Imagen Docker Hub:** [ENLACE DE DOCKER HUB]
 - **Video de sustentación:** [ENLACE DEL VIDEO]
 

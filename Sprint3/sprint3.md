@@ -1,34 +1,90 @@
-# Sprint 3 – Implementación de Docker y Kubernetes
+# Sprint 3 DESARROLLO
+- CON EL SPRINT 3 CONCLUIMOS LA VIRTUALIZACION Y EL PROYECTO FINAL
+## Codigo de grupo (NN02-HDMB)
+- muy necesario para que la entrega del sprint 3 sea valido
+### Codigo impreso en Linux Mint g02-grafica
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/2975e486-e3d8-4ded-a191-5428bba8ffb4" />
+
+### Codigo impreso en Linux Rocky g02-consola
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/4fc92447-0430-400f-a6da-447a3384b174" />
 
 ##  Información general
+- En este apartado se data los recursos a utilizar
 
-**Proyecto:** Proyecto Final – Sistemas Operativos  
-**Grupo:** 02  
-**Sprint:** 3  
-**Máquina gráfica:** Linux Mint  
-**Máquina de consola:** Rocky Linux  
-**Imagen base de Docker:** Debian  
-**Periodo académico:** Segundo semestre de 2026.
-
-## Objetivo del Sprint 3
-
-Implementar y documentar el uso de tecnologías de virtualización y contenedores mediante Docker y Kubernetes, utilizando Debian como imagen base. Además, configurar un entorno Minikube para desplegar aplicaciones, administrar Pods y comprobar el funcionamiento de los servicios.
-
-## Tecnologías utilizadas
-
-| Tecnología | Función |
+|Recurso |Tipo|
 |---|---|
-| Linux Mint | Sistema operativo de la máquina gráfica. |
-| Rocky Linux | Sistema operativo de la máquina de consola. |
-| Debian | Distribución utilizada como imagen base de Docker. |
-| Docker | Plataforma para construir y administrar contenedores. |
-| Docker Hub | Plataforma para publicar y descargar imágenes Docker. |
-| Kubernetes | Sistema para administrar aplicaciones en contenedores. |
-| Minikube | Herramienta para ejecutar Kubernetes localmente. |
+|**Máquina gráfica:**| Linux Mint|  
+|**Máquina de consola:**| Rocky Linux|  
+|**Imagen base de Docker:**| Debian|  
+
+### Objetivo del Sprint 3
+- Aqui se data el objetivo dado en el campus código sprint-3 necesario para la nota máxima el cual es Implementar y documentar el uso de tecnologías de virtualización y contenedores mediante Docker y Kubernetes, utilizando Debian como imagen base que se le asigna a nuestro grupo, Además configurar un entorno Minikube para desplegar aplicaciones administrar Pods y comprobar el funcionamiento de los servicios
+
+### Recopilación de todo lo necesario para completar el sprint 3 al 100% de la nota maxima
+
+| recurso | Función |
+|---|---|
+| Linux Mint | Sistema operativo de la máquina gráfica|
+| Rocky Linux | Sistema operativo de la máquina de consola|
+| Debian | Distribución utilizada como imagen base de Docker|
+| Docker | Plataforma para construir y administrar contenedores|
+| Docker Hub | Plataforma para publicar y descargar imágenes Docker|
+| Kubernetes | Sistema para administrar aplicaciones en contenedores|
+| Minikube | Herramienta para ejecutar Kubernetes localmente|
+
+### Paso previo al Punto 1 ajustar parámetros para g02-consola
+- es muy necesario para poder correr el minikube (instruccion dada en el pdf 'proyecto final SO')
+
+### parametros iniciales de maquina virtual c0nsola g02-consola
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/048d7cca-ee2e-4c99-b687-03a5081736fc" />
+
+### PRUEBA NUMERO 1 (4096 MB)
+- SE HACE LA PRIMERA PRUEBA CON EL OBJETIVO DE VER SI EL COMPUTADOR HOST LO SOPORTA ES DE (7.7 GB)
+
+<img width="783" height="497" alt="image" src="https://github.com/user-attachments/assets/0ddfeba3-4fe4-4fe4-a052-fd405c8455af" />
+
+- Caracteristicas nuevas 4 gb g02-consola
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/57a3694d-e4ef-43cf-97fc-609584717c9a" />
+
+- algunos parametros de memoria y conexion con github
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/c0387fae-64f3-4167-9bb7-38460c500801" />
+
+### Punto 1 Dockerfile
+
+### Puntos necesarios para coronar el punto 1 dockerfile
+
+- Partir de la imagen base asignada (debian)
+- Instalar git curl un editor y un compilador usando apt
+- Crear un usuario sin permisos de administrador
+- Que cada instrucción tenga un comentario
+
+### Imagen base para docker file
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5cda1a86-6777-412e-8a51-07e278158861" />
+
+### IMAGEN DE DOCKER 
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/840d0094-5fb1-4007-aff1-57a432ffb006" />
+
+### Instalando la herramientas git, curl, nano, gcc && rm
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/f23a21b7-eb73-494f-b4cb-d5588e1e6e87" />
+
+
+
+
+
+
+
+
 
 ##  Construcción de la imagen Docker
 
-Para desarrollar esta actividad se creó un archivo llamado `Dockerfile`, utilizando Debian como imagen base.
+- Para desarrollar esta actividad se creó un archivo llamado Dockerfile, utilizando Debian como imagen base.
 
 Se instalaron las siguientes herramientas:
 
@@ -37,7 +93,7 @@ Se instalaron las siguientes herramientas:
 - Nano: editor de texto.
 - Build-essential: conjunto de herramientas para compilar programas.
 
-También se creó un usuario llamado `estudiante`, sin privilegios administrativos, para ejecutar los procesos dentro del contenedor.
+También se creó un usuario llamado (`estudiante`,) sin privilegios administrativos, para ejecutar los procesos dentro del contenedor.
 
 ### Contenido del Dockerfile
 
@@ -379,4 +435,8 @@ concluyo que la asignatura so me ah enseñado muchos conocimientos necesarios pa
 ## Enlaces del proyecto
 
 - **Video de sustentación:** [ENLACE DEL VIDEO]
+
+tmux new -s espejo
+tmux attach -t espejo
+
 

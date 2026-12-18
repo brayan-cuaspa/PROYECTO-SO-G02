@@ -85,13 +85,18 @@ docker run --rm g02-debian:1.0 whoami
 
 ### Evidencias
 
-[Insertar captura del Dockerfile]
+<img width="956" height="536" alt="crear docker y cargar debian" src="https://github.com/user-attachments/assets/20210d88-3d1b-4455-af87-71670ef5c6d5" />
 
-[Insertar captura de la construcción de la imagen]
 
-[Insertar captura del resultado de docker images]
+<img width="956" height="531" alt="imagen debian" src="https://github.com/user-attachments/assets/d4a12b97-a562-4b36-b169-b7a2afff869c" />
 
-[Insertar captura de la comprobación del usuario]
+
+<img width="956" height="536" alt="crear docker y cargar debian" src="https://github.com/user-attachments/assets/f41dff33-fa8d-45a7-85e6-c52f67c6ce61" />
+
+<img width="953" height="533" alt="captura estudiante" src="https://github.com/user-attachments/assets/1ff5e998-5d95-40cf-a35d-ded33be841e9" />
+
+<img width="950" height="535" alt="docker run whoami" src="https://github.com/user-attachments/assets/4e255d83-42de-41a8-8510-9ece7bbd147f" />
+
 
 ## 5. Creación y administración de contenedores
 

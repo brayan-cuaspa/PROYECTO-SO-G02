@@ -74,6 +74,16 @@
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/f23a21b7-eb73-494f-b4cb-d5588e1e6e87" />
 
+### COMPROBRANDO LA IMAGEN 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/52605144-c2fe-4a19-a42d-2a954d8dec00" />
+
+### IMAGEN CREADA 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/e9a21ff5-c39f-43b6-8aa5-1084a5b6d89e" />
+
+
+
 
 
 

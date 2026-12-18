@@ -405,6 +405,63 @@ docker pull TU_USUARIO/g02-debian:1.0
 
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/cec85765-dace-4062-94ad-e5a3ad0c1676" />
 
+### POR FIIIN EL MINUKUBE YA INSTALADO Y DESGADO LA IMAGEN BASE 
+- Aqui cabe a recalcar que el mismo sistema le asigno 3.7 GB por que el host esta en su maxima capacidad
+
+### miniKube en READY
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/9cafe2a0-1b73-47f1-a4ee-16d6551ff972" />
+
+### REPLICAS 
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/c97ec2cd-9b61-4e27-8a36-bd29610a8399" />
+
+### SOLUCIONANDO EL ERROR DE LA LINEA 16
+
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/7397d581-6842-49e0-a96f-50e631e41362" />
+
+### Punto importante los nodos todavia no estaban en ready en la captura anterior debido a que estaba descargando las imagenes
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a4996ce6-ee3f-4a6e-9cea-1c25c8a73067" />
+
+- replicas de kubernetes en READY
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/badafdae-0a3a-4500-b15f-05c708670429" />
+
+### entrada de usuario sin privilegios y la herramienta git
+- Usuario brayan
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/043ba690-eb20-4d6e-b879-0659f4312510" />
+
+- version de git
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/340b21bf-9b1a-42b5-9ee8-f2adf0a9a507" />
+
+- escalado de las cuatro replicas RUNNING
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/d2d8bf76-052b-4178-98d7-7f18e5c960f7" />
+
+- BORRADO DE PODS
+- EN LA CAPTURA ANTERIOR VERIFICAMOS QUE HAY CUATRO REPLICAS AHORA VAMOS HACER EL BORRADO DE UNA
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a024d56a-3363-42a6-ba08-d5dbb3524902" />
+
+### dato importante
+
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a03c9f13-5046-4af7-942d-6842a9fe813e" />
+
+comprobante de que los 4 pod a pesar de que ha sido eliminado uno crea otro y si pongo a dormir a todos siguen corriendo esto es porque Al borrar el pod 5l9j8 el ReplicaSet asociado al Deployment detectó que solo quedaban 3 réplicas y creó automáticamente el pod 5l55b para volver a las 4 réplicas deseadas. Kubernetes mantiene el estado declarado mediante este bucle de reconciliación ademas el miniKube corre en --driver=docker del mi usuario brayan17 sin sudo
+
+
+
+
+
+
+
+
+
+
 
 
 

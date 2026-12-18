@@ -1,0 +1,18 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: g02-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: g02-app
+  template:
+    metadata:
+      labels:
+        app: g02-app
+    spec:
+      containers:
+      - name: g02-container
+        image: brayandockerg2/g02-imagen:1.0
+        command: ["sleep", "infinity"]

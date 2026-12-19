@@ -1,5 +1,5 @@
 <img width="100%" alt="powerpointfinalizado" src="https://github.com/user-attachments/assets/3dbc6dd7-3d66-427c-b1a7-54dc346b69d1" />
-### Grupo 02  Universidad del Valle Sede Norte 
+
 **Tecnología en Desarrollo de Software** 
 Repositorio principal: 
 [brayan-cuaspa/PROYECTO-SO-G02](https://github.com/brayan-cuaspa/PROYECTO-SO-G02)
@@ -29,7 +29,7 @@ La ficha de verificación de versión completa está en [plan/ficha-version.md](
 
 - [Sprint 0 · Arranque](FICHA-VERSION.md)
 - [Sprint 0 · Arranque](PLAN-DE-TRABAJO.md)
-- [Sprint 1 · Montaje]()
+- [Sprint 1 · Montaje](Sprint.md)
 - [Sprint 2 · Servicios](sprint-2.md)
 - [Sprint 3 · Cierre](sprint3.md)
 

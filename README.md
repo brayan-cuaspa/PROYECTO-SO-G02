@@ -1,8 +1,5 @@
 <img width="100%" alt="powerpointfinalizado" src="https://github.com/user-attachments/assets/3dbc6dd7-3d66-427c-b1a7-54dc346b69d1" />
-
-## PROYECTO FINAL DE SISTEMAS OPERATIVOS GRUPO 2
-
-### Grupo 02  Universidad del Valle  
+### Grupo 02  Universidad del Valle Sede Norte 
 **Tecnología en Desarrollo de Software** 
 Repositorio principal: 
 [brayan-cuaspa/PROYECTO-SO-G02](https://github.com/brayan-cuaspa/PROYECTO-SO-G02)

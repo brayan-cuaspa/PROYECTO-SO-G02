@@ -1,11 +1,11 @@
 <img width="100%" alt="powerpointfinalizado" src="https://github.com/user-attachments/assets/3dbc6dd7-3d66-427c-b1a7-54dc346b69d1" />
 
-# PROYECTO-SO-G02
-PROYECTO FINAL DE SISTEMAS OPERATIVOS GRUPO 2
+## PROYECTO FINAL DE SISTEMAS OPERATIVOS GRUPO 2
 
-## Grupo 02  Universidad del Valle  
-Tecnología en Desarrollo de Software 
-Repositorio: [brayan-cuaspa/PROYECTO-SO-G02](https://github.com/brayan-cuaspa/PROYECTO-SO-G02)
+### Grupo 02  Universidad del Valle  
+**Tecnología en Desarrollo de Software** 
+Repositorio principal: 
+[brayan-cuaspa/PROYECTO-SO-G02](https://github.com/brayan-cuaspa/PROYECTO-SO-G02)
 
 ### Objetivo de este proyecto
 
@@ -22,9 +22,9 @@ Montar dos máquinas virtuales con Linux Mint y Rocky Linux en VirtualBox de Ora
 
 | Máquina virtual | Distribución | Versión | Rol |
 |---|---|---|---|
-|g02-grafica|Linux Mint XFCE |22.3| Entorno gráfico, 2 navegadores y 2 editores script con ícono |
-|g02-consola|Rocky Linux |9.9 (Blue Onyx)| Servicios, usuarios, firewall, Docker y Minikube |
-|Imagen Docker|Debian |debian:latest| Imagen base asignada para el Dockerfile |
+|g02-grafica|Linux Mint XFCE |22.3|Entorno gráfico, 2 navegadores y 2 editores script con ícono|
+|g02-consola|Rocky Linux |9.9 (Blue Onyx)|Servicios, usuarios, firewall, Docker y Minikube|
+|Imagen Docker|Debian |debian:latest|Imagen base asignada para el Dockerfile|
 
 La ficha de verificación de versión completa está en [plan/ficha-version.md](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/blob/main/plan/ficha-version.md).
 
@@ -52,12 +52,12 @@ La ficha de verificación de versión completa está en [plan/ficha-version.md](
 
 ## Conclusiones del proyecto
 
-Brayan Javier Cuaspa 
-A lo largo del proyecto aprendí a montar y administrar dos distribuciones Linux distintas, desde el particionado manual hasta la gestión de usuarios, permisos firewall scripts procesos Docker y Kubernetes Una de las mayores dificultades fue adaptar Minikube en Rocky Linux cuando se agotó el espacio en /var y la particion de memoria en rocky Linux debido a que el teclado tiene todos los caracteres revueltos esto se soluciono el ssh y lo del /var lo solucioné ampliando la RAM a 3.7 GB y agregando un disco de 40 GB con XFS y montajes para Docker Si volviera a hacerlo planificaría desde el inicio una partición /var más grande para contenedores y dejaría todo el entorno documentado paso a paso para facilitar la sustentación
+### Brayan Javier Cuaspa 
+A lo largo del proyecto aprendí a montar y administrar dos distribuciones Linux distintas ROCKY LINUX como consola y LINUX MINT como grafica desde el particionado manual hasta la gestión de usuarios permisos firewall scripts procesos Docker y Kubernetes Una de las mayores dificultades fue adaptar Minikube en Rocky Linux cuando se agotó el espacio en /var y la particion de memoria en rocky Linux debido a que el teclado tiene todos los caracteres revueltos esto se soluciono el ssh y lo del /var lo solucioné ampliando la RAM a 3.7 GB y agregando un disco de 40 GB con otra particion manual 39GB /VAR y montajes para Docker Si volviera a hacerlo planificaría desde el inicio una partición /VAR más grande para contenedores y dejaría todo el entorno documentado paso a paso para facilitar la sustentación ademas desde un inicio hubiera hecho uso de las herramientas git y ssh la primera para facilitarme la vida en subir archivos de las dos VM y la segunda para evitar esa perdedera de tiempo en escribir un resto de codigos que en eso se fue todo noviembre y diciembre :(
 
 ## Declaración de uso de inteligencia artificial
 
-Se utilizó Inteligencia Artificial como apoyo para comprender errores técnicos (por ejemplo durante la instalación en modo texto y el ajuste de espacio para Minikube por que no se me creaba el backup en el sprint 2 y un resto de preguntas como para que sirve tal codigo como se hacen tablas titulos o se cambia el tipo de letra en GitHub aclaro que si me vi el PDF guia de GuitHub y Github pages recordar sintaxis de comandos y las evidencias fueron realizadas y verificadas directamente por nosotros ninguna fue alterada o creada por IA
+Se utilizó Inteligencia Artificial como apoyo para comprender errores técnicos (por ejemplo durante la instalación en modo texto y el ajuste de espacio para Minikube /var por que no se me creaba el backup en el sprint 2 y un resto de preguntas como para que sirve tal codigo como se hacen tablas titulos o se cambia el tipo de letra en GitHub aclaro que si me vi el PDF guia de GuitHub y Github pages recordar sintaxis de comandos y las evidencias fueron realizadas y verificadas directamente por nosotros ninguna fue alterada o creada por IA
 
 ## Enlaces
 

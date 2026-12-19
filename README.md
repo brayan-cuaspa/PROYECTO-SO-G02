@@ -27,11 +27,11 @@ La ficha de verificación de versión completa está en [plan/ficha-version.md](
 
 ## Páginas de los sprints
 
-- [Sprint 0 · Arranque]()
-- [Sprint 0 · Arranque](PLAN-DE-TRABAJO.md)
+- [Sprint 0 · Arranque FICHA](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/blob/main/PLAN/FICHA-VERSION.md)
+- [Sprint 0 · Arranque PLAN](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/blob/main/PLAN/PLAN-DE-TRABAJO.md)
 - [Sprint 1 · Montaje](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/blob/main/Sprint%201/Evidencias_sprint_1/Sprint.md)
-- [Sprint 2 · Servicios](sprint-2.md)
-- [Sprint 3 · Cierre](sprint3.md)
+- [Sprint 2 · Servicios](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/blob/main/Sprint%202/sprint-2.md)
+- [Sprint 3 · Cierre](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/blob/main/Sprint3/sprint3.md)
 
 ---
 

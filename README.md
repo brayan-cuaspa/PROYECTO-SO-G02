@@ -1,4 +1,4 @@
-![powerpointfinalizado](https://github.com/user-attachments/assets/3dbc6dd7-3d66-427c-b1a7-54dc346b69d1)
+<img src="https://github.com/user-attachments/assets/3dbc6dd7-3d66-427c-b1a7-54dc346b69d1" alt="powerpointfinalizado" width="800" />
 
 # PROYECTO-SO-G02
 PROYECTO FINAL DE SISTEMAS OPERATIVOS GRUPO 2

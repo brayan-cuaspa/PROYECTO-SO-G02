@@ -6,12 +6,9 @@ PROYECTO FINAL DE SISTEMAS OPERATIVOS GRUPO 2
 Tecnología en Desarrollo de Software 
 Repositorio: [brayan-cuaspa/PROYECTO-SO-G02](https://github.com/brayan-cuaspa/PROYECTO-SO-G02)
 
----
 ### Objetivo de este proyecto
 
 Montar dos máquinas virtuales con Linux Mint y Rocky Linux en VirtualBox de Oracle configurarlas con su respectiva partición de memoria tambien configurarle la red el Firewall publicar en Docker Hub una imagen propia desplegarla en Kubernetes y contar lo que hicimos en este sitio
-
----
 
 ## Integrantes y lo que hizo cada uno
 
@@ -19,7 +16,6 @@ Montar dos máquinas virtuales con Linux Mint y Rocky Linux en VirtualBox de Ora
 |---|---|
 | Brayan Javier Cuaspa|Coordinación general máquinas virtuales y red seguridad/usuarios firewall scripts procesos Docker Docker Hub Kubernetes y sitio web |
 |Andres Vergara Meztizo|red y ssh creo EL YAML, EL scrip zombie las carpetas y el orden de los sprints sitio-web|
----
 
 ## Distribuciones del grupo (Grupo 02)
 
@@ -30,8 +26,6 @@ Montar dos máquinas virtuales con Linux Mint y Rocky Linux en VirtualBox de Ora
 |Imagen Docker|Debian |debian:latest| Imagen base asignada para el Dockerfile |
 
 La ficha de verificación de versión completa está en [plan/ficha-version.md](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/blob/main/plan/ficha-version.md).
-
----
 
 ## Páginas de los sprints
 
@@ -55,21 +49,17 @@ La ficha de verificación de versión completa está en [plan/ficha-version.md](
 
 ---
 
-## Conclusiones
+## Conclusiones del proyecto
 
 Brayan Javier Cuaspa 
 A lo largo del proyecto aprendí a montar y administrar dos distribuciones Linux distintas, desde el particionado manual hasta la gestión de usuarios, permisos firewall scripts procesos Docker y Kubernetes Una de las mayores dificultades fue adaptar Minikube en Rocky Linux cuando se agotó el espacio en /var y la particion de memoria en rocky Linux debido a que el teclado tiene todos los caracteres revueltos esto se soluciono el ssh y lo del /var lo solucioné ampliando la RAM a 3.7 GB y agregando un disco de 40 GB con XFS y montajes para Docker Si volviera a hacerlo planificaría desde el inicio una partición /var más grande para contenedores y dejaría todo el entorno documentado paso a paso para facilitar la sustentación
 
----
-
 ## Declaración de uso de inteligencia artificial
 
-Se utilizó Inteligencia Artificial como apoyo para comprender errores técnicos (por ejemplo durante la instalación en modo texto y el ajuste de espacio para Minikube por que no se me creaba el backup en el sprint 2 y un resto de preguntas como para que sirve tal codigo como se hacen tablas titulos o se cambia el tipo de letra en GitHub aclaro que si me vi el PDF guia de GuitHub y Github pages recordar sintaxis de comandos y las evidencias fueron realizadas y verificadas directamente por nosotros ninguna fue alterada o creada por IA.
-
----
+Se utilizó Inteligencia Artificial como apoyo para comprender errores técnicos (por ejemplo durante la instalación en modo texto y el ajuste de espacio para Minikube por que no se me creaba el backup en el sprint 2 y un resto de preguntas como para que sirve tal codigo como se hacen tablas titulos o se cambia el tipo de letra en GitHub aclaro que si me vi el PDF guia de GuitHub y Github pages recordar sintaxis de comandos y las evidencias fueron realizadas y verificadas directamente por nosotros ninguna fue alterada o creada por IA
 
 ## Enlaces
 
 ### Repositorio [https://github.com/brayan-cuaspa/PROYECTO-SO-G02](https://github.com/brayan-cuaspa/PROYECTO-SO-G02)
 ### Docker Hub [https://hub.docker.com/r/brayandockerg2/g02-imagen](https://hub.docker.com/r/brayandockerg2/g02-imagen)
-### Sitio publicado (pendiente)
+### Sitio publicado [https://brayan-cuaspa.github.io/PROYECTO-SO-G02/]

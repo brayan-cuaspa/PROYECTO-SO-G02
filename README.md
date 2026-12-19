@@ -61,6 +61,16 @@ La ficha de verificación de versión completa está en [Plan/ficha-version.md](
 
 ### Brayan Javier Cuaspa 
 A lo largo del proyecto aprendí a montar y administrar dos distribuciones Linux distintas ROCKY LINUX como consola y LINUX MINT como grafica desde el particionado manual hasta la gestión de usuarios permisos firewall scripts procesos Docker y Kubernetes Una de las mayores dificultades fue adaptar Minikube en Rocky Linux cuando se agotó el espacio en /var y la particion de memoria en rocky Linux debido a que el teclado tiene todos los caracteres revueltos esto se soluciono el ssh y lo del /var lo solucioné ampliando la RAM a 3.7 GB y agregando un disco de 40 GB con otra particion manual 39GB /VAR y montajes para Docker Si volviera a hacerlo planificaría desde el inicio una partición /VAR más grande para contenedores y dejaría todo el entorno documentado paso a paso para facilitar la sustentación ademas desde un inicio hubiera hecho uso de las herramientas git y ssh la primera para facilitarme la vida en subir archivos de las dos VM y la segunda para evitar esa perdedera de tiempo en escribir un resto de codigos que en eso se fue todo noviembre y diciembre :(
+### Andres elias vergara mestizo
+Durante el desarrollo de este proyecto de Sistemas Operativos, aprendimos a poner en práctica muchos de los conocimientos adquiridos a lo largo del semestre. Mediante la
+instalación y configuración de Linux Mint y Rocky Linux, logramos comprender mejor el funcionamiento de los sistemas operativos, la administración de usuarios, los permisos,
+la configuración de redes y la conexión remota mediante SSH. También aprendimos a utilizar diferentes comandos y a crear scripts que nos permitieron automatizar tareas y administrar procesos de manera más eficiente.
+
+En el último sprint, fortalecimos nuestros conocimientos sobre Docker, Kubernetes y Minikube, aprendiendo a crear imágenes, administrar contenedores, publicar en Docker Hub 
+y gestionar las réplicas de los Pods. Aunque durante el desarrollo se presentaron errores y dificultades, como la falta de espacio en disco y algunos fallos en los scripts, 
+logramos solucionarlos mediante el trabajo en equipo. Consideramos que este proyecto fue muy importante para nuestra formación como estudiantes de desarrollo de software, ya
+que nos permitió relacionar la teoría con la práctica y adquirir conocimientos que podremos aplicar en futuros proyectos de nuestra carrera.
+
 
 ## Declaración de uso de inteligencia artificial
 

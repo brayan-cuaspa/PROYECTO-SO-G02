@@ -27,9 +27,10 @@ La ficha de verificación de versión completa está en [plan/ficha-version.md](
 
 ## Páginas de los sprints
 
-- [Sprint 0 · Arranque](sprint0.md)
-- [Sprint 1 · Montaje](sprint1.md)
-- [Sprint 2 · Servicios](sprint2.md)
+- [Sprint 0 · Arranque](FICHA-VERSION.md)
+- [Sprint 0 · Arranque](PLAN-DE-TRABAJO.md)
+- [Sprint 1 · Montaje]()
+- [Sprint 2 · Servicios](sprint-2.md)
 - [Sprint 3 · Cierre](sprint3.md)
 
 ---

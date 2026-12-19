@@ -69,5 +69,5 @@ Se utilizó Inteligencia Artificial como apoyo para comprender errores técnicos
 ## Enlaces
 
 ### Repositorio [https://github.com/brayan-cuaspa/PROYECTO-SO-G02](https://github.com/brayan-cuaspa/PROYECTO-SO-G02)
-### Docker Hub [https://hub.docker.com/r/brayandockerg2/g02-imagen](https://hub.docker.com/r/brayandockerg2/g02-imagen)
+### Docker Hub [https://hub.docker.com/r/brayandockerg2/g02-imagen](https://hub.docker.com/repository/docker/brayandockerg2/g02-imagen/general)
 ### Sitio publicado [https://brayan-cuaspa.github.io/PROYECTO-SO-G02/]

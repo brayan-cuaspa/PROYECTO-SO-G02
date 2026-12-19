@@ -2,6 +2,7 @@
 
 **Tecnología en Desarrollo de Software** 
 Repositorio principal: 
+
 [brayan-cuaspa/PROYECTO-SO-G02](https://github.com/brayan-cuaspa/PROYECTO-SO-G02)
 
 ### Objetivo de este proyecto
@@ -23,7 +24,15 @@ Montar dos máquinas virtuales con Linux Mint y Rocky Linux en VirtualBox de Ora
 |g02-consola|Rocky Linux |9.9 (Blue Onyx)|Servicios, usuarios, firewall, Docker y Minikube|
 |Imagen Docker|Debian |debian:latest|Imagen base asignada para el Dockerfile|
 
-La ficha de verificación de versión completa está en [plan/ficha-version.md](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/blob/main/plan/ficha-version.md).
+### Maquina virtual grafica Linux Mint
+
+<img width="959" height="494" alt="image" src="https://github.com/user-attachments/assets/e81a4686-c874-4788-b733-9d13a0cf7d1e" />
+
+### Maquina virtual consola Rocky Linux 
+
+<img width="959" height="498" alt="image" src="https://github.com/user-attachments/assets/bff0adc2-eb31-47ed-8746-18f14a3d8ded" />
+
+La ficha de verificación de versión completa está en [Plan/ficha-version.md](https://github.com/brayan-cuaspa/PROYECTO-SO-G02/tree/main/PLAN).
 
 ## Páginas de los sprints
 
